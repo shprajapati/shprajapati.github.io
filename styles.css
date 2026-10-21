@@ -1579,6 +1579,12 @@ body.hero-ready .hero-enter-6 {
   background: rgba(0, 0, 0, 0.35);
   border: 1px solid var(--card-border);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a.shot-url:hover,
+a.shot-url:focus-visible {
+  color: var(--text);
 }
 
 .shot-viewport {
