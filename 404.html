@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>404 — Route not found · Sanket Prajapati</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+    .nf { min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 96px 0 64px; }
+    .nf-code {
+      font-family: var(--display); font-weight: 700; letter-spacing: -0.06em; line-height: 0.85;
+      font-size: clamp(7rem, 30vw, 18rem); margin: 0;
+      color: transparent; -webkit-text-stroke: 1.5px var(--line-strong);
+      position: relative;
+    }
+    .nf-code span { display: inline-block; animation: glitch 4s steps(1) infinite; }
+    .nf-code span:nth-child(2) { color: var(--lime); -webkit-text-stroke: 0; animation-delay: 0.3s; }
+    @keyframes glitch {
+      0%, 92%, 100% { transform: none; opacity: 1; }
+      93% { transform: translate(-4px, 2px) skewX(-8deg); opacity: 0.6; }
+      95% { transform: translate(5px, -3px); }
+      97% { transform: translate(-2px, 0) skewX(6deg); opacity: 0.8; }
+    }
+    .nf-log { display: inline-block; text-align: left; margin: 28px 0 18px; padding: 16px 20px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--ink-2); color: var(--muted); max-width: 100%; overflow-x: auto; }
+    .nf-log p { margin: 0; white-space: nowrap; }
+    .nf-log .err { color: var(--danger); }
+    .nf-log .ok { color: var(--lime); }
+    .nf-title { font-family: var(--display); font-weight: 600; font-size: clamp(1.75rem, 5vw, 2.75rem); letter-spacing: -0.035em; margin: 0 0 10px; }
+    .nf-title .serif { color: var(--lime); }
+    .nf-desc { color: var(--muted); margin: 0 auto 28px; max-width: 440px; }
+    .nf-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    @media (prefers-reduced-motion: reduce) { .nf-code span { animation: none; } }
+  </style>
+</head>
+<body>
+  <div class="blueprint" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label" id="cursor-label"></span></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <main class="nf">
+    <div class="wrap">
+      <p class="nf-code" aria-hidden="true"><span>4</span><span>0</span><span>4</span></p>
+      <div class="nf-log mono" aria-hidden="true">
+        <p>&gt; GET <span id="nf-path">/unknown</span></p>
+        <p class="err">✕ 404 · route not found in system.architecture</p>
+        <p class="ok">✓ suggested route: /</p>
+      </div>
+      <h1 class="nf-title">This page isn't part of the <em class="serif">blueprint.</em></h1>
+      <p class="nf-desc">The link may be old or mistyped. Let's get you back to something that's actually been built.</p>
+      <div class="nf-actions">
+        <a class="btn btn-lime" href="/" data-magnetic><span>Back to the portfolio</span><i aria-hidden="true">→</i></a>
+        <a class="btn btn-ghost" href="/#contact" data-magnetic><span>Contact me</span><i aria-hidden="true">↗</i></a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var el = document.getElementById("nf-path");
+      if (el) el.textContent = location.pathname.length > 48 ? location.pathname.slice(0, 45) + "…" : location.pathname;
+    })();
+  </script>
+  <script src="/script.js" defer></script>
+</body>
+</html>

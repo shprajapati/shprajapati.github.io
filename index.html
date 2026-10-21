@@ -25,6 +25,155 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shprajapati.github.io/#person",
+      "name": "Sanket Prajapati",
+      "jobTitle": "Full Stack Architect",
+      "description": "Full stack architect with 12+ years building scalable SaaS products and web systems with CodeIgniter 4, Node.js, React and AI integrations.",
+      "url": "https://shprajapati.github.io/",
+      "image": "https://shprajapati.github.io/img/sanket-prajapati.webp",
+      "sameAs": [
+        "https://github.com/shprajapati",
+        "https://www.linkedin.com/in/sanket-prajapati"
+      ],
+      "knowsAbout": [
+        "SaaS development",
+        "System architecture",
+        "CodeIgniter 4",
+        "PHP",
+        "Node.js",
+        "React",
+        "Next.js",
+        "MySQL",
+        "AI integration"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://shprajapati.github.io/#service",
+      "name": "Sanket Prajapati — SaaS & Web Systems Architect",
+      "url": "https://shprajapati.github.io/",
+      "image": "https://shprajapati.github.io/img/og-image.jpg",
+      "founder": {
+        "@id": "https://shprajapati.github.io/#person"
+      },
+      "areaServed": "Worldwide",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SaaS Development",
+              "description": "Multi-tenant SaaS with auth, billing hooks and analytics-ready data models."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Web Apps",
+              "description": "Tailored CRUD, dashboards and integrations on CodeIgniter 4 or Node + React."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "System Architecture",
+              "description": "Blueprints for APIs, modules and deployment so builds stay consistent."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Integration",
+              "description": "Secure, role-aware AI features wired to your schema and audit trails."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does the first consultation cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing. The scoping call is free and comes with no obligation — you leave with a clearer technical direction whether we work together or not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build an MVP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on scope. After the scoping call you get a written estimate with milestones. A focused MVP with 3–5 core workflows typically lands in the 8–12 week range."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do. The repository, hosting, domain and payment accounts are set up in your name from day one, and you get setup notes and architecture docs at handover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work on our existing codebase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I regularly extend and stabilise existing PHP, CodeIgniter, Node and React systems. An architecture audit is a good first step if you're unsure what you have."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign NDAs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I'm happy to sign an NDA before you share product details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we communicate, and what about time zones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I work remote-first from India (IST) with overlap for UK, EU and Middle East hours, and early or late calls for US teams. Expect weekly demos on a staging environment and a reply within one business day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can agree an ongoing support or retainer arrangement for fixes, monitoring and new features — or a clean handover so your own team can take over."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -395,6 +544,49 @@
               <button class="btn btn-lime" type="submit"><span class="btn-label">Send me the guide</span><i aria-hidden="true">↓</i></button>
             </form>
             <p class="form-status mono" id="lead-magnet-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-num mono">?</span>
+          <h2 class="sec-label mono" id="faq-title">FAQ — before you ask</h2>
+        </header>
+        <div class="faq-grid">
+          <h3 class="big-title" data-reveal>Questions founders <em class="serif">usually</em> ask.</h3>
+          <div class="faq-list">
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">How much does the first consultation cost?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>Nothing. The scoping call is free and comes with no obligation — you leave with a clearer technical direction whether we work together or not.</p>
+          </details>
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">How long does it take to build an MVP?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>It depends on scope. After the scoping call you get a written estimate with milestones. A focused MVP with 3–5 core workflows typically lands in the 8–12 week range.</p>
+          </details>
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">Who owns the code?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>You do. The repository, hosting, domain and payment accounts are set up in your name from day one, and you get setup notes and architecture docs at handover.</p>
+          </details>
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">Can you work on our existing codebase?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>Yes. I regularly extend and stabilise existing PHP, CodeIgniter, Node and React systems. An architecture audit is a good first step if you're unsure what you have.</p>
+          </details>
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">Do you sign NDAs?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>Yes. I'm happy to sign an NDA before you share product details.</p>
+          </details>
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">How do we communicate, and what about time zones?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>I work remote-first from India (IST) with overlap for UK, EU and Middle East hours, and early or late calls for US teams. Expect weekly demos on a staging environment and a reply within one business day.</p>
+          </details>
+          <details class="faq" data-reveal>
+            <summary><span class="faq-q">What happens after launch?</span><span class="svc-icon" aria-hidden="true"></span></summary>
+            <p>We can agree an ongoing support or retainer arrangement for fixes, monitoring and new features — or a clean handover so your own team can take over.</p>
+          </details>
           </div>
         </div>
       </div>
